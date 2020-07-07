@@ -1,15 +1,12 @@
-Welcome to the mekmek01 wiki!
-
-
-* Mekatronik
-  * Mekatroniska system
-    * Stativ
-      * Fackverk
-      * Balk
-      * Skruvar
-      * Lager
-      * Växlar
-      * Hjul
+# Mekatronik
+* Mekatroniska system
+  * Stativ
+    * Fackverk
+    * Balk
+    * Skruvar
+    * Lager
+    * Växlar
+    * Hjul
   * Aktuator
     * Hydraulik
     * Elmotorer
@@ -27,41 +24,41 @@ Welcome to the mekmek01 wiki!
         * NOT
         * OR
         * AND
-    * Sensorer
-      * Gränslägesbrytare
-      * Fotoceller
-        * Sändare mottagare
-        * Reflexavkännande
-        * Direktavkännande
-      * Givare
-        * Tungelement
-        * Kapacitiv
-        * Induktiv
-  * Mekanik
-    * Mekanikens gyllene regel
-      * Utväxling
-      * Hävstång
-      * Sluttande plan
-    * Krafter
-      * Cylinderkraft
-      * Vridmoment
-        * Skruv
-        * Motor 
-  * Elektronik
-    * Elektromekaniska
-    * El-schema
-      * Förbindningar
-      * Symboler
-    * Electricitet
-      * Effekt
-        * Effektlagen
-      * Resistans
-        * Ledningsresistans
-        * Resistorer
-      * Spänning
-        * Spänningskällor
-      * Ström
-        * Ohms lag
-        * Atomer
-        * Växelström
-        * Likström
+  * Sensorer
+    * Gränslägesbrytare
+    * Fotoceller
+      * Sändare mottagare
+      * Reflexavkännande
+      * Direktavkännande
+    * Givare
+      * Tungelement
+      * Kapacitiv
+      * Induktiv
+* Mekanik
+  * Mekanikens gyllene regel
+    * Utväxling
+    * Hävstång
+    * Sluttande plan
+  * Krafter
+    * Cylinderkraft
+    * Vridmoment
+      * Skruv
+      * Motor 
+* Elektronik
+  * Elektromekaniska
+  * El-schema
+    * Förbindningar
+    * Symboler
+  * Electricitet
+    * Effekt
+      * Effektlagen
+    * Resistans
+      * Ledningsresistans
+      * Resistorer
+    * Spänning
+      * Spänningskällor
+    * Ström
+      * Ohms lag
+      * Atomer
+      * Växelström
+      * Likström
