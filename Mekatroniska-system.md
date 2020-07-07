@@ -12,3 +12,4 @@ På bilden nedan finns alla delar som ett mekatroniskt system använder.
 Den [mekaniska konstruktionen](mekanisk-konstruktion) i detta exempel ett [fackverk](fackverk) är den del som allt skruvas fast på.
 [Växellådan](växellåda) som är en mekanisk del ser till att [kraft](kraft) och [vridmoment](vridmoment) blir rätt.
 
+![Mekatroniskt System](https://github.com/thuma/mekmek01/blob/master/MekatronisktSystem.png?raw=true)
