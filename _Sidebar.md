@@ -1,63 +1,63 @@
-* [Mekatroniska system](Mekatroniska-system)
-  * Stativ
-    * Fackverk
-    * Balk
-    * Skruvar
-    * Lager
-    * Växlar
-    * Hjul
-  * Aktuator
-    * Hydraulik
-    * Elmotorer
-    * Pneumatik
-      * Schema
-      * Cylindrar
-      * Ventiler
-  * Styrsysten
-    * Relä
-    * I/O
-    * PLC
-      * Ladderprogrammering
-      * Logiska grindar
-        * XOR
-        * NOT
-        * OR
-        * AND
-  * Sensorer
-    * Gränslägesbrytare
-    * Fotoceller
-      * Sändare mottagare
-      * Reflexavkännande
-      * Direktavkännande
-    * Givare
-      * Tungelement
-      * Kapacitiv
-      * Induktiv
-* Mekanik
-  * Mekanikens gyllene regel
-    * Utväxling
-    * Hävstång
-    * Sluttande plan
-  * Krafter
-    * Cylinderkraft
-    * Vridmoment
-      * Skruv
-      * Motor 
-* Elektronik
-  * Elektromekaniska
-  * El-schema
-    * Förbindningar
-    * Symboler
-  * Electricitet
-    * Effekt
-      * Effektlagen
-    * Resistans
-      * Ledningsresistans
-      * Resistorer
-    * Spänning
-      * Spänningskällor
-    * Ström
-      * Ohms lag
-      * Atomer
-      * Växelström
-      * Likström
+* [Mekatroniska system](mekatroniska-system)
+  * [Stativ](stativ)
+    * [Fackverk](fackverk)
+    * [Balk](balk)
+    * [Skruvar](skruvar)
+    * [Lager](lager)
+    * [Växlar](växlar)
+    * [Hjul](hjul)
+  * [Aktuator](aktuator)
+    * [Hydraulik](hydraulik)
+    * [Elmotorer](elmotor)
+    * [Pneumatik](pneumatik)
+      * [Schema](schema)
+      * [Cylindrar](cylindrar)
+      * [Ventiler](ventiler)
+  * [Styrsysten](styrsystem)
+    * [Relä](rela)
+    * [I/O](io)
+    * [PLC](plc)
+      * [Ladderprogrammering](ladderprogrammering)
+      * [Logiska grindar](logiska-grindar)
+        * [XOR](xor)
+        * [NOT](not)
+        * [OR](or)
+        * [AND](and)
+  * [Sensorer](sensorer)
+    * [Gränslägesbrytare](sränslägesbrytare)
+    * [Fotoceller](fotoceller)
+      * [Sändare mottagare](sandare-mottagare)
+      * [Reflexavkännande](reflexavkännande)
+      * [Direktavkännande](direktavkännande)
+    * [Lägesgivare](lagesgivare)
+      * [Tungelement](tungelement)
+      * [Kapacitiv](kapacitiv)
+      * [Induktiv](induktiv)
+* [Mekanik](mekanik)
+  * [Mekanikens gyllene regel](mekanikens-gyllene-regel)
+    * [Utväxling](utvaxling)
+    * [Hävstång](havstang)
+    * [Sluttande plan](sluttande-plan)
+  * [Krafter](krafter)
+    * [Cylinderkraft](cylinderkraft)
+    * [Vridmoment](vridmoment)
+      * [Skruv](skruv)
+      * [Motor](motor)
+* [Elektronik](elektronik)
+  * [Elektromekaniska](elektromekaniska)
+  * [El-schema](el-schema)
+    * [Förbindningar](forbindningar)
+    * [Symboler](el-symboler)
+  * [Electricitet](electricitet)
+    * [Effekt](effekt)
+      * [Effektlagen](effektlagen)
+    * [Resistans](resistans)
+      * [Ledningsresistans](ledningsresistans)
+      * [Resistorer](resistorer)
+    * [Spänning](spänning)
+      * [Spänningskällor](spänningskallor)
+    * [Ström](ström)
+      * [Ohms lag](ohms-lag)
+      * [Atomer](atomer)
+      * [Växelström](vaxelstrom)
+      * [Likström](likstrom)
