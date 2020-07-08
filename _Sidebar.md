@@ -25,7 +25,7 @@
         * [OR](or)
         * [AND](and)
   * [Sensorer](sensorer)
-    * [Gränslägesbrytare](sränslägesbrytare)
+    * [Gränslägesbrytare](gränslägesbrytare)
     * [Fotoceller](fotoceller)
       * [Sändare mottagare](sandare-mottagare)
       * [Reflexavkännande](reflexavkännande)
