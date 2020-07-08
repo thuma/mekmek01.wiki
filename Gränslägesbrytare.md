@@ -1,0 +1,2 @@
+# Vad är en gränslägesbrytare?
+Omvandlar mekaniskt läge till elektrisk signal. På samma sätt som en knapp kan bryta eller slå på strömmen så reagerar gränslägesbrytaren när någon trycker på den mekaniskt.
